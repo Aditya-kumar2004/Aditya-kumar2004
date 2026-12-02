@@ -94,7 +94,8 @@ const aditya = {
 
 | 🗂️ Project | 📝 Description | 🛠️ Stack | 📅 Updated |
 |-----------|---------------|----------|------------|
-| 💻 [**lpu-hostel-room-exchange**](https://github.com/Aditya-kumar2004/lpu-hostel-room-exchange)<br/>`⭐ 1` | Official hostel room exchange & multi-party swap platform built with React, D... | `–` | `Dec 2026` |
+| 💻 [**neet-2026-syllabus-tracker**](https://github.com/Aditya-kumar2004/neet-2026-syllabus-tracker) · [🔗 Live](https://neetsyllabus.vercel.app) | NEET (UG) 2026 Syllabus Roadmap and Progress Tracker for Tanisha Chandel cove... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
+| 💻 [**lpu-hostel-room-exchange**](https://github.com/Aditya-kumar2004/lpu-hostel-room-exchange)<br/>`⭐ 1` | Official hostel room exchange & multi-party swap platform built with React, D... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
 | 💻 [**MaanakSetu**](https://github.com/Aditya-kumar2004/MaanakSetu) | MaanakSetu – Digital Legal Metrology platform for business onboarding, weighi... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Nov 2026` |
 | 💻 [**github-asana-workflow-practice**](https://github.com/Aditya-kumar2004/github-asana-workflow-practice) | Practicing GitHub and Asana project management workflow, including issues, la... | `–` | `Nov 2026` |
 | 💻 [**lumiere-luxury-cinemas**](https://github.com/Aditya-kumar2004/lumiere-luxury-cinemas) · [🔗 Live](https://lumiere-luxury-cinemas.vercel.app) | LUMIÈRE — Modern luxury cinema & movie ticket booking platform built with Rea... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Nov 2026` |
@@ -138,7 +139,7 @@ const aditya = {
 
 </div>
 
-> 🤖 *Auto-generated on 01 December 2026 at 16:18 UTC · 41 public repos*
+> 🤖 *Auto-generated on 02 December 2026 at 21:45 UTC · 42 public repos*
 <!-- PROJECTS:END -->
 
 ---
