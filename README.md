@@ -94,6 +94,8 @@ const aditya = {
 
 | 🗂️ Project | 📝 Description | 🛠️ Stack | 📅 Updated |
 |-----------|---------------|----------|------------|
+| 💻 [**Smart-Campus-Management**](https://github.com/Aditya-kumar2004/Smart-Campus-Management) | Smart Campus Management System for managing attendance, student records, and ... | `–` | `Dec 2026` |
+| 💻 [**Hospital-Appointment-Booking-System**](https://github.com/Aditya-kumar2004/Hospital-Appointment-Booking-System) | Hospital Appointment Booking System for managing doctor availability, patient... | `–` | `Dec 2026` |
 | 💻 [**CA-Portal**](https://github.com/Aditya-kumar2004/CA-Portal) | No description provided. | `–` | `Dec 2026` |
 | 💻 [**neet-2026-syllabus-tracker**](https://github.com/Aditya-kumar2004/neet-2026-syllabus-tracker) · [🔗 Live](https://neetsyllabus.vercel.app) | NEET (UG) 2026 Syllabus Roadmap and Progress Tracker for Tanisha Chandel cove... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
 | 💻 [**lpu-hostel-room-exchange**](https://github.com/Aditya-kumar2004/lpu-hostel-room-exchange)<br/>`⭐ 1` | Official hostel room exchange & multi-party swap platform built with React, D... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
@@ -140,7 +142,7 @@ const aditya = {
 
 </div>
 
-> 🤖 *Auto-generated on 04 December 2026 at 01:15 UTC · 43 public repos*
+> 🤖 *Auto-generated on 05 December 2026 at 08:07 UTC · 45 public repos*
 <!-- PROJECTS:END -->
 
 ---
