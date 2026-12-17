@@ -94,6 +94,7 @@ const aditya = {
 
 | 🗂️ Project | 📝 Description | 🛠️ Stack | 📅 Updated |
 |-----------|---------------|----------|------------|
+| 💻 [**nptel-certificate-verification**](https://github.com/Aditya-kumar2004/nptel-certificate-verification) | React + Vite application for dynamic certificate verification by roll number,... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
 | 💻 [**MaanakSetu**](https://github.com/Aditya-kumar2004/MaanakSetu)<br/>`⭐ 1` | MaanakSetu – Digital Legal Metrology platform for business onboarding, weighi... | ![JavaScript](https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logo=js&logoColor=white) | `Dec 2026` |
 | 💻 [**Smart-Campus-Management**](https://github.com/Aditya-kumar2004/Smart-Campus-Management) | Smart Campus Management System for managing attendance, student records, and ... | `–` | `Dec 2026` |
 | 💻 [**Hospital-Appointment-Booking-System**](https://github.com/Aditya-kumar2004/Hospital-Appointment-Booking-System) | Hospital Appointment Booking System for managing doctor availability, patient... | `–` | `Dec 2026` |
@@ -142,7 +143,7 @@ const aditya = {
 
 </div>
 
-> 🤖 *Auto-generated on 16 December 2026 at 11:49 UTC · 45 public repos*
+> 🤖 *Auto-generated on 17 December 2026 at 06:14 UTC · 46 public repos*
 <!-- PROJECTS:END -->
 
 ---
