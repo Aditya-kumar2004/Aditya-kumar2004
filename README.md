@@ -2,19 +2,26 @@
   <img src="assets/banner.webp" width="100%" alt="Aditya Kumar — Full Stack Developer and Problem Solver" />
 </div>
 
-## About Me
+<img src="assets/heading-about.svg" width="100%" alt="About Me" />
 
-Hello! I'm **Aditya Kumar**, a Computer Science student and Full Stack Developer. I enjoy developing practical applications, designing backend systems, working with databases and exploring modern technologies.
+<table>
+<tr>
+<td width="52%" valign="middle">
 
-```javascript
-const aditya = {
-  role: "Full Stack Developer",
-  education: "B.Tech CS/IT",
-  location: "India",
-  interests: ["Web Development", "System Design", "AI", "DSA"],
-  goal: "Build impactful software products"
-};
-```
+> Hi, I'm **Aditya Kumar**, a Computer Science student and Full Stack Developer. I enjoy creating practical applications, solving real-world problems, and continuously learning new technologies to build impactful solutions.
+
+<img src="assets/about-code.svg" width="100%" alt="about_me.js" />
+
+</td>
+<td width="48%" align="center" valign="middle">
+  <img src="assets/about-laptop.webp" width="100%" alt="Aditya Kumar developer portrait" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,python,js,java,postgres&theme=dark" height="36" alt="React, Node.js, Python, JavaScript, Java and PostgreSQL" />
+  <br />
+  <sub>**Building** &nbsp;•&nbsp; **Learning** &nbsp;•&nbsp; **Innovating**</sub>
+</td>
+</tr>
+</table>
 
 <img src="assets/heading-stats.svg" width="100%" alt="GitHub Statistics" />
 
