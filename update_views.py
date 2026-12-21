@@ -44,7 +44,7 @@ def render_badge_svg(count_14d):
     num_cx = left_w + right_w / 2
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" viewBox="0 0 {total_w} 28" role="img" aria-label="UNIQUE VISITORS (14D): {num_text}">
   <rect x="0" y="0" width="{left_w}" height="28" fill="#161b22"/>
-  <rect x="{left_w}" y="0" width="{right_w}" height="28" fill="#6ee7b7"/>
+  <rect x="{left_w}" y="0" width="{right_w}" height="28" fill="#f59e0b"/>
   <rect x="0.5" y="0.5" width="{total_w - 1}" height="27" fill="none" stroke="#30363d" stroke-width="1"/>
   <text x="{left_w / 2}" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e6edf3">UNIQUE VISITORS (14D)</text>
   <text x="{num_cx}" y="18.2" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11.5" font-weight="800" fill="#0a0d12">{num_text}</text>
