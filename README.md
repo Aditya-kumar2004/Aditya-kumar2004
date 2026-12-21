@@ -23,12 +23,6 @@ const aditya = {
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aditya-kumar2004&theme=flat&no-frame=true&no-bg=true&column=4" width="100%" alt="GitHub profile trophies" />
-</div>
-
 ## Technical Skills
 
 <div align="center">
