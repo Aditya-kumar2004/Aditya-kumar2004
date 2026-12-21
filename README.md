@@ -28,16 +28,16 @@ const aditya = {
 <div align="center">
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js,php&theme=dark" alt="Java, C++, Python, JavaScript and PHP" />
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,php&theme=dark" alt="Java, C++, C, Python, JavaScript and PHP" />
 
 **Frontend**  
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css&theme=dark" alt="React, Vite, Tailwind, HTML and CSS" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css&theme=dark" alt="React, Vite, Tailwind, Three.js, HTML and CSS" />
 
 **Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,laravel&theme=dark" alt="Node.js, Express, Django and Laravel" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,laravel,graphql&theme=dark" alt="Node.js, Express, Spring Boot, Django, Laravel and GraphQL" />
 
 **Databases and Tools**  
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,git,docker,postman,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, Git, Docker, Postman and VS Code" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,aws,git,docker,postman,figma,blender,unity,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, AWS, Git, Docker, Postman, Figma, Blender, Unity and VS Code" />
 
 </div>
 
