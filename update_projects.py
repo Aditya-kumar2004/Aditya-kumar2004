@@ -371,7 +371,7 @@ def generate_project_grid(repos, card_paths):
             img = card_paths[repo["name"]]
             cells.append(
                 f'<td width="50%" align="center" valign="top">'
-                f'<a href="{url}"><img src="{img}" width="100%" alt="{name}" /></a>'
+                f'<a href="{url}"><img src="{img}" width="460" height="162" alt="{name}" /></a>'
                 f"</td>"
             )
         if len(cells) == 1:
