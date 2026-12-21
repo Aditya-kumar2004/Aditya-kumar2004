@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Aditya Kumar — Full Stack Developer and Problem Solver" />
+  <img src="assets/banner.webp" width="100%" alt="Aditya Kumar — Full Stack Developer and Problem Solver" />
 </div>
 
 ## About Me
@@ -295,6 +295,6 @@ Automatically synchronized from my public, non-fork GitHub repositories. Each pr
   <a href="mailto:adityakuma876@gmail.com"><img src="assets/badge-email.svg" height="38" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aditya-kumar7050/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/adityakr2004/"><img src="assets/badge-leetcode.svg" height="38" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="https://github.com/Aditya-kumar2004"><img src="assets/badge-github.svg" height="38" alt="GitHub" /></a>
 </p>
 
-<img src="assets/footer-banner.png" width="100%" alt="Thank you for visiting my GitHub profile!" />
+<img src="assets/footer-banner.webp" width="100%" alt="Thank you for visiting my GitHub profile!" />
 
 </div>
