@@ -13,8 +13,8 @@
     <polyline points="1,18 12,24 23,18" stroke="#f59e0b" opacity="0.72"/>
   </g>
   <!-- Heading text -->
-  <text x="42" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#e6edf3">
-    Featured <tspan fill="#f59e0b">Projects</tspan>
+  <text x="42" y="31" font-family="'Inter', 'SF Pro Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif" font-size="23" font-weight="600" letter-spacing="-0.5" fill="#e6edf3">
+    Featured <tspan fill="#f59e0b" font-weight="500">Projects</tspan>
   </text>
   <!-- Amber </> icon right -->
   <text x="914" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#f59e0b">&lt;/&gt;</text>
