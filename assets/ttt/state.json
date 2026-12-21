@@ -5,20 +5,25 @@
     "",
     "",
     "",
-    "",
+    "O",
     "",
     "",
     ""
   ],
-  "next_turn": "O",
+  "next_turn": "X",
   "winner": null,
   "winning_line": [],
   "last_move": {
-    "player": "X",
+    "player": "O",
     "user": "Aditya-kumar2004",
-    "cell": 1
+    "cell": 6
   },
   "moves": [
+    {
+      "player": "O",
+      "user": "Aditya-kumar2004",
+      "cell": 6
+    },
     {
       "player": "X",
       "user": "Aditya-kumar2004",
