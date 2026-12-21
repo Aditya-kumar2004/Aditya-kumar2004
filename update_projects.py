@@ -284,7 +284,7 @@ def generate_project_grid(repos, card_paths):
         '<table width="100%">'
         + "".join(rows)
         + "</table>"
-        + f'<p align="center"><sub>Automatically synchronized · {len(repos)} public repositories</sub></p>'
+        + f'<p align="center"><sub>Explore all {len(repos)} public repositories on <a href="https://github.com/{GITHUB_USERNAME}?tab=repositories">GitHub</a></sub></p>'
     )
 
 
