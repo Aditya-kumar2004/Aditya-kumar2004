@@ -34,20 +34,15 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python update_projects.py
 
-      - name: Update unique profile visitors badge
-        env:
-          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
-        run: python update_views.py
-
       - name: Commit updated README and project cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/projects/ assets/views-data.json assets/profile-views.svg
+          git add README.md assets/projects/
           if git diff --cached --quiet; then
             echo "No README changes to commit."
           else
-            git commit -m "Update featured GitHub projects and unique visitors [skip ci]"
+            git commit -m "Update featured GitHub projects [skip ci]"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
