@@ -1,6 +1,6 @@
 {
   "board": [
-    "",
+    "X",
     "",
     "",
     "",
@@ -10,11 +10,21 @@
     "",
     ""
   ],
-  "next_turn": "X",
+  "next_turn": "O",
   "winner": null,
   "winning_line": [],
-  "last_move": null,
-  "moves": [],
+  "last_move": {
+    "player": "X",
+    "user": "Aditya-kumar2004",
+    "cell": 1
+  },
+  "moves": [
+    {
+      "player": "X",
+      "user": "Aditya-kumar2004",
+      "cell": 1
+    }
+  ],
   "x_wins": 0,
   "o_wins": 0,
   "draws": 0
