@@ -238,7 +238,11 @@ Automatically synchronized from my public, non-fork GitHub repositories. Each pr
 ## Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya-kumar2004&bg_color=0d1117&color=9ca3af&line=8b949e&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aditya-kumar2004/Aditya-kumar2004/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aditya-kumar2004/Aditya-kumar2004/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Aditya-kumar2004/Aditya-kumar2004/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ## Most Used Languages
