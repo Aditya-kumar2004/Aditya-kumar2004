@@ -262,15 +262,13 @@ Automatically synchronized from my public, non-fork GitHub repositories. Each pr
 
 <div align="center">
 
-<h3><code>&lt;/&gt;</code> &nbsp; Let's Build Something Meaningful</h3>
+<img src="assets/footer-heading.svg" width="82%" alt="Let's Build Something Meaningful" />
 
 <sub>Open to learning, collaboration and exciting software development opportunities.</sub>
 
-<br /><br />
-
-<a href="mailto:adityakuma876@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aditya-kumar7050/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/adityakr2004/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="https://github.com/Aditya-kumar2004"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-<br /><br />
+<p align="center">
+  <a href="mailto:adityakuma876@gmail.com"><img src="assets/badge-email.svg" height="38" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aditya-kumar7050/"><img src="assets/badge-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/adityakr2004/"><img src="assets/badge-leetcode.svg" height="38" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="https://github.com/Aditya-kumar2004"><img src="assets/badge-github.svg" height="38" alt="GitHub" /></a>
+</p>
 
 <img src="assets/footer-banner.png" width="100%" alt="Thank you for visiting my GitHub profile!" />
 
