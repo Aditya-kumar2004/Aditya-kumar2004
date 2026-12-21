@@ -19,9 +19,9 @@
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
-  <!-- Glowing accent icon box -->
+  <!-- Glowing accent icon box (real project logo when available) -->
   <rect x="17" y="20" width="42" height="42" rx="10" fill="#0d2233" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.3"/>
-  <text x="38" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
+  <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KICA8cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIwIiBmaWxsPSIjRkY0NTAwIi8+CiAgPHRleHQgeD0iNTAiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QTwvdGV4dD4KPC9zdmc+Cg==" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
 
   <!-- Repo title -->
   <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.8" font-weight="700" fill="#f0f6fc">Alpha-Podcast-Platform</text>
