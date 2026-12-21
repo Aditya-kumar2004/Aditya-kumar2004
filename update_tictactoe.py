@@ -97,14 +97,14 @@ def build_readme_block(state):
     last_move = state.get("last_move")
 
     if winner == "DRAW":
-        status = "🤝 **It's a Draw!** Click **New Game** below to play again."
+        status = "🤝 <b>It's a Draw!</b> Click <b>New Game</b> below to play again."
     elif winner in ("X", "O"):
         who = f"@{last_move['user']}" if last_move else winner
         color_icon = "🟠" if winner == "X" else "⚪"
-        status = f"🏆 {color_icon} **Player {winner} wins!** (Winning move by **{who}**)"
+        status = f"🏆 {color_icon} <b>Player {winner} wins!</b> (Winning move by <b>{who}</b>)"
     else:
         color_icon = "🟠" if next_turn == "X" else "⚪"
-        status = f"{color_icon} **Current turn: `{next_turn}`** — Click any empty square below to make your move!"
+        status = f"{color_icon} <b>Current turn: <code>{next_turn}</code></b> — Click any empty square below to make your move!"
 
     rows = []
     for r in range(3):
