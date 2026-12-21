@@ -1,5 +1,6 @@
 import json
 import os
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -14,7 +15,7 @@ SVG_PATH = Path("assets/profile-views.svg")
 def load_data():
     if DATA_PATH.exists():
         return json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    return {"base_views": 252, "daily_uniques": {}}
+    return {"base_views": 0, "daily_uniques": {}}
 
 
 def fetch_traffic_uniques():
@@ -35,17 +36,17 @@ def fetch_traffic_uniques():
     return response.json().get("views", [])
 
 
-def render_badge_svg(total):
-    num_text = str(total)
-    left_w = 150
-    right_w = max(58, 28 + len(num_text) * 9)
+def render_badge_svg(count_14d):
+    num_text = str(count_14d)
+    left_w = 188
+    right_w = max(56, 26 + len(num_text) * 9)
     total_w = left_w + right_w
     num_cx = left_w + right_w / 2
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" viewBox="0 0 {total_w} 28" role="img" aria-label="UNIQUE VISITORS: {num_text}">
-  <rect x="0" y="0" width="{left_w}" height="28" rx="0" fill="#161b22"/>
-  <rect x="{left_w}" y="0" width="{right_w}" height="28" rx="0" fill="#6ee7b7"/>
-  <rect x="0.5" y="0.5" width="{total_w - 1}" height="27" rx="0" fill="none" stroke="#30363d" stroke-width="1"/>
-  <text x="{left_w / 2}" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#e6edf3">UNIQUE VISITORS</text>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="28" viewBox="0 0 {total_w} 28" role="img" aria-label="UNIQUE VISITORS (14D): {num_text}">
+  <rect x="0" y="0" width="{left_w}" height="28" fill="#161b22"/>
+  <rect x="{left_w}" y="0" width="{right_w}" height="28" fill="#6ee7b7"/>
+  <rect x="0.5" y="0.5" width="{total_w - 1}" height="27" fill="none" stroke="#30363d" stroke-width="1"/>
+  <text x="{left_w / 2}" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e6edf3">UNIQUE VISITORS (14D)</text>
   <text x="{num_cx}" y="18.2" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="11.5" font-weight="800" fill="#0a0d12">{num_text}</text>
 </svg>
 """
@@ -54,7 +55,6 @@ def render_badge_svg(total):
 def main():
     data = load_data()
     daily = data.setdefault("daily_uniques", {})
-    base = int(data.get("base_views", 252))
 
     views = fetch_traffic_uniques()
     if views is not None:
@@ -66,11 +66,13 @@ def main():
             if uniques > int(daily.get(day, 0)):
                 daily[day] = uniques
 
-    total = base + sum(int(v) for v in daily.values())
+    cutoff = (datetime.now(timezone.utc).date() - timedelta(days=13)).isoformat()
+    last_14d = sum(int(v) for k, v in daily.items() if k >= cutoff)
+
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    SVG_PATH.write_text(render_badge_svg(total), encoding="utf-8")
-    print(f"Updated {SVG_PATH} with total unique visitors: {total}")
+    SVG_PATH.write_text(render_badge_svg(last_14d), encoding="utf-8")
+    print(f"Updated {SVG_PATH} with 14-day unique visitors: {last_14d}")
 
 
 if __name__ == "__main__":
