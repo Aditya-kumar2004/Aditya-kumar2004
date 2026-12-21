@@ -108,6 +108,22 @@ A curated collection of full-stack applications, web platforms, and software eng
 </tr>
 </table>
 
+<img src="assets/heading-game.svg" width="100%" alt="Play Tic-Tac-Toe" />
+
+<!-- TICTACTOE:START -->
+<div align="center">
+
+<p>🟠 **Current turn: `X`** — Click any empty square below to make your move!</p>
+
+<table><tr><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A1&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A1%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-0.svg" width="78" height="78" alt="Cell 1: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A2&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A2%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-1.svg" width="78" height="78" alt="Cell 2: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A3&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A3%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-2.svg" width="78" height="78" alt="Cell 3: empty" /></a></td></tr><tr><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A4&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A4%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-3.svg" width="78" height="78" alt="Cell 4: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A5&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A5%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-4.svg" width="78" height="78" alt="Cell 5: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A6&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A6%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-5.svg" width="78" height="78" alt="Cell 6: empty" /></a></td></tr><tr><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A7&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A7%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-6.svg" width="78" height="78" alt="Cell 7: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A8&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A8%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-7.svg" width="78" height="78" alt="Cell 8: empty" /></a></td><td align="center" valign="middle"><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Amove%3A9&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20place%20%2A%2AX%2A%2A%20in%20square%20%2A%2A9%2A%2A%21%20The%20board%20updates%20automatically%20in%20~15%20seconds."><img src="assets/ttt/cell-8.svg" width="78" height="78" alt="Cell 9: empty" /></a></td></tr></table>
+
+<sub><b>🟠 X Wins:</b> 0 &nbsp;·&nbsp; <b>⚪ O Wins:</b> 0 &nbsp;·&nbsp; <b>Draws:</b> 0</sub>
+
+<p><a href="https://github.com/Aditya-kumar2004/Aditya-kumar2004/issues/new?title=ttt%3Areset&body=Just%20hit%20%2A%2ASubmit%20new%20issue%2A%2A%20to%20reset%20the%20Tic-Tac-Toe%20board%20and%20start%20a%20fresh%20game%21"><img src="https://img.shields.io/badge/New_Game-161b22?style=for-the-badge&logo=githubactions&logoColor=f59e0b" height="28" alt="New Game / Reset" /></a></p>
+
+</div>
+<!-- TICTACTOE:END -->
+
 ---
 
 <div align="center">

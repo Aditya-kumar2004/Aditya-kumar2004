@@ -1,0 +1,21 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "next_turn": "X",
+  "winner": null,
+  "winning_line": [],
+  "last_move": null,
+  "moves": [],
+  "x_wins": 0,
+  "o_wins": 0,
+  "draws": 0
+}
