@@ -28,7 +28,7 @@
 <table>
 <tr>
 <td width="40%" align="center" valign="middle">
-  <img src="assets/stats-desk.svg" width="100%" alt="Developer desk illustration" />
+  <img src="assets/stats-desk.webp" width="100%" alt="Developer desk illustration" />
 </td>
 <td width="60%" align="center" valign="middle">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&background=0d1117&border=30363d&stroke=30363d&ring=f59e0b&fire=fbbf24&currStreakNum=ffffff&sideNums=f59e0b&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&border_radius=12" width="100%" alt="GitHub contribution streak" />
