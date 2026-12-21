@@ -12,6 +12,18 @@ GITHUB_TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 API_URL = f"https://api.github.com/users/{GITHUB_USERNAME}/repos"
 CARDS_DIR = Path("assets/projects")
 
+# Vibrant rotating card border/icon accent palettes (no plain orange spam)
+CARD_THEMES = [
+    ("#22d3ee", "#0b2430"),  # Cyan
+    ("#10b981", "#0a291f"),  # Emerald
+    ("#f472b6", "#2b1222"),  # Rose Pink
+    ("#38bdf8", "#0d2233"),  # Sky
+    ("#4ade80", "#0d2a18"),  # Mint Green
+    ("#fb7185", "#2d131a"),  # Coral
+    ("#2dd4bf", "#0a2825"),  # Teal
+    ("#a78bfa", "#1f1833"),  # Soft Violet
+]
+
 LANGUAGE_COLORS = {
     "JavaScript": "#F7DF1E",
     "TypeScript": "#3178C6",
@@ -88,82 +100,140 @@ def format_date(value):
         return "Unknown"
 
 
-def render_card_svg(repo):
+def pick_icon_svg(repo_name, accent):
+    n = repo_name.lower()
+    if any(k in n for k in ["cert", "nptel", "doc", "verify", "vault", "book"]):
+        return (
+            f'<rect x="29" y="30" width="18" height="22" rx="2.5" fill="none" stroke="{accent}" stroke-width="1.9"/>'
+            f'<line x1="33" y1="36" x2="43" y2="36" stroke="{accent}" stroke-width="1.6" stroke-linecap="round"/>'
+            f'<line x1="33" y1="41" x2="43" y2="41" stroke="{accent}" stroke-width="1.6" stroke-linecap="round"/>'
+            f'<circle cx="38" cy="47" r="2.2" fill="{accent}"/>'
+        )
+    if any(k in n for k in ["hospital", "health", "pharma", "heart", "care", "booking"]):
+        return (
+            f'<rect x="28" y="31" width="20" height="19" rx="3" fill="none" stroke="{accent}" stroke-width="1.9"/>'
+            f'<line x1="28" y1="37" x2="48" y2="37" stroke="{accent}" stroke-width="1.6"/>'
+            f'<line x1="38" y1="41" x2="38" y2="47" stroke="{accent}" stroke-width="2" stroke-linecap="round"/>'
+            f'<line x1="35" y1="44" x2="41" y2="44" stroke="{accent}" stroke-width="2" stroke-linecap="round"/>'
+        )
+    if any(k in n for k in ["campus", "school", "hostel", "portal", "tracker", "syllabus"]):
+        return (
+            f'<polygon points="38,29 27,36 49,36" fill="none" stroke="{accent}" stroke-width="1.8" stroke-linejoin="round"/>'
+            f'<line x1="31" y1="36" x2="31" y2="47" stroke="{accent}" stroke-width="1.8"/>'
+            f'<line x1="38" y1="36" x2="38" y2="47" stroke="{accent}" stroke-width="1.8"/>'
+            f'<line x1="45" y1="36" x2="45" y2="47" stroke="{accent}" stroke-width="1.8"/>'
+            f'<line x1="28" y1="49" x2="48" y2="49" stroke="{accent}" stroke-width="1.9" stroke-linecap="round"/>'
+        )
+    if any(k in n for k in ["ai", "bot", "rag", "agent", "ml", "setu", "saas", "os"]):
+        return (
+            f'<circle cx="38" cy="40" r="9.5" fill="none" stroke="{accent}" stroke-width="1.8"/>'
+            f'<circle cx="38" cy="40" r="3" fill="{accent}"/>'
+            f'<line x1="38" y1="27" x2="38" y2="30.5" stroke="{accent}" stroke-width="1.8" stroke-linecap="round"/>'
+            f'<line x1="38" y1="49.5" x2="38" y2="53" stroke="{accent}" stroke-width="1.8" stroke-linecap="round"/>'
+            f'<line x1="25" y1="40" x2="28.5" y2="40" stroke="{accent}" stroke-width="1.8" stroke-linecap="round"/>'
+            f'<line x1="47.5" y1="40" x2="51" y2="40" stroke="{accent}" stroke-width="1.8" stroke-linecap="round"/>'
+        )
+    return (
+        f'<text x="38" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
+        f'font-size="16" font-weight="700" fill="{accent}">&lt;/&gt;</text>'
+    )
+
+
+def render_card_svg(repo, idx):
+    accent, icon_bg = CARD_THEMES[idx % len(CARD_THEMES)]
+
     raw_name = repo.get("name", "Unnamed repository")
-    display_name = raw_name if len(raw_name) <= 26 else raw_name[:24] + "..."
+    # Smart font sizing so longer names fit cleanly without ugly truncation
+    if len(raw_name) <= 24:
+        title_size = 15.8
+        display_name = raw_name
+    elif len(raw_name) <= 32:
+        title_size = 13.6
+        display_name = raw_name
+    else:
+        title_size = 13.0
+        display_name = raw_name[:30] + "..."
     name = html.escape(display_name)
 
     raw_desc = (repo.get("description") or "No description provided.").strip()
-    wrapped = textwrap.wrap(raw_desc, width=48)
+    wrapped = textwrap.wrap(raw_desc, width=50)
     if len(wrapped) > 2:
-        line2 = wrapped[1][:45].rstrip() + "..."
-        lines = [wrapped[0], line2]
+        lines = [wrapped[0], wrapped[1][:47].rstrip() + "..."]
     else:
         lines = wrapped or ["No description provided."]
 
     desc_svg = ""
     for i, line in enumerate(lines):
-        y = 80 + i * 19
+        y = 76 + i * 18
         desc_svg += (
             f'<text x="72" y="{y}" font-family="-apple-system, BlinkMacSystemFont, '
-            f'\'Segoe UI\', Helvetica, Arial, sans-serif" font-size="12.5" '
+            f'\'Segoe UI\', Helvetica, Arial, sans-serif" font-size="12.2" '
             f'fill="#9ca3af">{html.escape(line)}</text>'
         )
 
     language = repo.get("language") or "Code"
-    lang_color = LANGUAGE_COLORS.get(language, "#f59e0b")
+    lang_color = LANGUAGE_COLORS.get(language, accent)
     lang_label = html.escape(language if len(language) <= 13 else language[:11] + "..")
-    pill_w = max(68, 28 + len(lang_label) * 7)
-    pill_x = 440 - 18 - pill_w
+    pill_w = max(66, 28 + len(lang_label) * 6.8)
+    pill_x = 460 - 18 - pill_w
 
     stars = repo.get("stargazers_count", 0)
     forks = repo.get("forks_count", 0)
     updated = format_date(repo.get("updated_at"))
+    icon_svg = pick_icon_svg(raw_name, accent)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 166" width="440" height="166">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 162" width="460" height="162">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#11141a"/>
-      <stop offset="100%" stop-color="#090b0f"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11151d"/>
+      <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
-    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#30363d" stop-opacity="0.0"/>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{accent}" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="{accent}" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
     </linearGradient>
+    <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="{accent}" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <!-- Matte black rounded card -->
-  <rect x="1" y="1" width="438" height="164" rx="14" fill="url(#cardBg)" stroke="#262c36" stroke-width="1.4"/>
-  <!-- Subtle warm amber top accent line -->
-  <rect x="18" y="1.5" width="220" height="2" rx="1" fill="url(#topAccent)"/>
+  <!-- Outer neon gradient border card -->
+  <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
+  <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
-  <!-- Left dark icon box -->
-  <rect x="18" y="22" width="40" height="40" rx="10" fill="#161412" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2"/>
-  <text x="38" y="47" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#f59e0b">&lt;/&gt;</text>
+  <!-- Glowing accent icon box -->
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="{icon_bg}" stroke="{accent}" stroke-opacity="0.65" stroke-width="1.3"/>
+  {icon_svg}
 
   <!-- Repo title -->
-  <text x="72" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">{name}</text>
+  <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="{title_size}" font-weight="700" fill="#f0f6fc">{name}</text>
 
   <!-- Language pill badge -->
-  <rect x="{pill_x}" y="26" width="{pill_w}" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <circle cx="{pill_x + 13}" cy="38" r="4.5" fill="{lang_color}"/>
-  <text x="{pill_x + 23}" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">{lang_label}</text>
+  <rect x="{pill_x:.1f}" y="24" width="{pill_w:.1f}" height="23" rx="11.5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="{pill_x + 12.5:.1f}" cy="35.5" r="4.2" fill="{lang_color}"/>
+  <text x="{pill_x + 22:.1f}" y="39.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e6edf3">{lang_label}</text>
 
-  <!-- Wrapped 2-line description -->
+  <!-- Description -->
   {desc_svg}
 
-  <!-- Subtle bottom divider -->
-  <line x1="18" y1="120" x2="422" y2="120" stroke="#1f242d" stroke-width="1"/>
+  <!-- Divider -->
+  <line x1="18" y1="115" x2="442" y2="115" stroke="#1e2430" stroke-width="1"/>
 
-  <!-- Footer stats -->
-  <text x="18" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9ca3af">
-    <tspan fill="#f59e0b">★</tspan> {stars}  ·  Forks: {forks}  ·  {html.escape(updated)}
-  </text>
+  <!-- Footer stats with crisp icons -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
+    <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> {stars}</text>
+    <text x="58" y="139"><tspan fill="{accent}">⑂</tspan> {forks} Forks</text>
+    <text x="128" y="139">Updated: {html.escape(updated)}</text>
+  </g>
 
-  <!-- Repository pill button -->
-  <rect x="320" y="128" width="102" height="25" rx="7" fill="#161b22" stroke="#363d48" stroke-width="1"/>
-  <text x="371" y="144.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">Repository ↗</text>
+  <!-- Repository button with mini GitHub Octocat icon -->
+  <rect x="334" y="123" width="108" height="25" rx="7" fill="#151b24" stroke="#3a4352" stroke-width="1"/>
+  <g transform="translate(345, 128) scale(0.62)">
+    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#e6edf3"/>
+  </g>
+  <text x="396" y="139.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#e6edf3">Repository ↗</text>
 </svg>
 """
 
@@ -173,17 +243,16 @@ def write_cards(repos):
     expected = set()
 
     card_paths = {}
-    for repo in repos:
+    for idx, repo in enumerate(repos):
         slug = safe_slug(repo["name"])
         filename = f"{slug}.svg"
         path = CARDS_DIR / filename
-        svg = render_card_svg(repo)
+        svg = render_card_svg(repo, idx)
         if not path.exists() or path.read_text(encoding="utf-8") != svg:
             path.write_text(svg, encoding="utf-8")
         expected.add(filename)
         card_paths[repo["name"]] = f"assets/projects/{filename}"
 
-    # Remove stale SVGs for deleted/renamed repos
     for existing in CARDS_DIR.glob("*.svg"):
         if existing.name not in expected:
             existing.unlink()
