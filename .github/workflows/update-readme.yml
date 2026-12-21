@@ -34,11 +34,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python update_projects.py
 
-      - name: Commit updated README
+      - name: Commit updated README and project cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/projects/
           if git diff --cached --quiet; then
             echo "No README changes to commit."
           else

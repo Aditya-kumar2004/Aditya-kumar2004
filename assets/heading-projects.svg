@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 52" width="920" height="52">
+  <defs>
+    <linearGradient id="amberProj" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <!-- Stacked layers icon in Amber -->
+  <g transform="translate(4, 11)" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="12,1 23,7 12,13 1,7" stroke="#f59e0b"/>
+    <polyline points="1,12.5 12,18.5 23,12.5" stroke="#fbbf24"/>
+    <polyline points="1,18 12,24 23,18" stroke="#f59e0b" opacity="0.72"/>
+  </g>
+  <!-- Heading text -->
+  <text x="42" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#e6edf3">
+    Featured <tspan fill="#f59e0b">Projects</tspan>
+  </text>
+  <!-- Amber </> icon right -->
+  <text x="914" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#f59e0b">&lt;/&gt;</text>
+  <!-- Amber underline -->
+  <rect x="0" y="45" width="920" height="2" rx="1" fill="url(#amberProj)"/>
+</svg>
