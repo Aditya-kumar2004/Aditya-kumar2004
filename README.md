@@ -16,30 +16,55 @@ const aditya = {
 };
 ```
 
-## GitHub Statistics
+<img src="assets/heading-stats.svg" width="100%" alt="GitHub Statistics" />
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aditya-kumar2004&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</div>
+<table>
+<tr>
+<td width="40%" align="center" valign="middle">
+  <img src="assets/stats-desk.svg" width="100%" alt="Developer desk illustration" />
+</td>
+<td width="60%" align="center" valign="middle">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&background=0d1117&border=30363d&stroke=30363d&ring=f59e0b&fire=fbbf24&currStreakNum=ffffff&sideNums=f59e0b&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&border_radius=12" width="100%" alt="GitHub contribution streak" />
+</td>
+</tr>
+</table>
 
-## Technical Skills
+<img src="assets/heading-skills.svg" width="100%" alt="Technical Skills" />
 
-<div align="center">
-
-**Languages**  
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,php&theme=dark" alt="Java, C++, C, Python, JavaScript and PHP" />
-
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css&theme=dark" alt="React, Vite, Tailwind, Three.js, HTML and CSS" />
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,laravel,graphql&theme=dark" alt="Node.js, Express, Spring Boot, Django, Laravel and GraphQL" />
-
-**Databases and Tools**  
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,aws,git,docker,postman,figma,blender,unity,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, AWS, Git, Docker, Postman, Figma, Blender, Unity and VS Code" />
-
-</div>
+<table>
+<tr>
+<td width="32%" valign="middle">
+  <img src="assets/skill-languages.svg" width="100%" alt="Languages" />
+</td>
+<td width="68%" valign="middle">
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,php&theme=dark" alt="Java, C++, C, Python, JavaScript and PHP" />
+</td>
+</tr>
+<tr>
+<td width="32%" valign="middle">
+  <img src="assets/skill-frontend.svg" width="100%" alt="Frontend" />
+</td>
+<td width="68%" valign="middle">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css&theme=dark" alt="React, Vite, Tailwind, Three.js, HTML and CSS" />
+</td>
+</tr>
+<tr>
+<td width="32%" valign="middle">
+  <img src="assets/skill-backend.svg" width="100%" alt="Backend" />
+</td>
+<td width="68%" valign="middle">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,laravel,graphql&theme=dark" alt="Node.js, Express, Spring Boot, Django, Laravel and GraphQL" />
+</td>
+</tr>
+<tr>
+<td width="32%" valign="middle">
+  <img src="assets/skill-tools.svg" width="100%" alt="Databases and Tools" />
+</td>
+<td width="68%" valign="middle">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,aws,git,docker,postman,figma,blender,unity,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, AWS, Git, Docker, Postman, Figma, Blender, Unity and VS Code" />
+</td>
+</tr>
+</table>
 
 ---
 
