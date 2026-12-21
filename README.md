@@ -46,7 +46,7 @@
   <img src="assets/skill-languages.svg" width="100%" alt="Languages" />
 </td>
 <td width="68%" valign="middle">
-  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,php&theme=dark" alt="Java, C++, C, Python, JavaScript and PHP" />
+  <img src="assets/icons-languages.svg" height="48" alt="Java, C++, C, Python, JavaScript and PHP" />
 </td>
 </tr>
 <tr>
@@ -54,7 +54,7 @@
   <img src="assets/skill-frontend.svg" width="100%" alt="Frontend" />
 </td>
 <td width="68%" valign="middle">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,html,css&theme=dark" alt="React, Vite, Tailwind, Three.js, HTML and CSS" />
+  <img src="assets/icons-frontend.svg" height="48" alt="React, Vite, Tailwind, Three.js, HTML and CSS" />
 </td>
 </tr>
 <tr>
@@ -62,7 +62,7 @@
   <img src="assets/skill-backend.svg" width="100%" alt="Backend" />
 </td>
 <td width="68%" valign="middle">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,laravel,graphql&theme=dark" alt="Node.js, Express, Spring Boot, Django, Laravel and GraphQL" />
+  <img src="assets/icons-backend.svg" height="48" alt="Node.js, Express, Spring Boot, Django, Laravel and GraphQL" />
 </td>
 </tr>
 <tr>
@@ -70,7 +70,7 @@
   <img src="assets/skill-tools.svg" width="100%" alt="Databases and Tools" />
 </td>
 <td width="68%" valign="middle">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,aws,git,docker,postman,figma,blender,unity,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, AWS, Git, Docker, Postman, Figma, Blender, Unity and VS Code" />
+  <img src="assets/icons-tools.svg" height="48" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, AWS, Git, Docker, Postman, Figma, Blender, Unity and VS Code" />
 </td>
 </tr>
 </table>
