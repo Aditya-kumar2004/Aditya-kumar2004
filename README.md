@@ -18,7 +18,7 @@
   <br />
   <img src="https://skillicons.dev/icons?i=react,nodejs,python,js,java,postgres&theme=dark" height="36" alt="React, Node.js, Python, JavaScript, Java and PostgreSQL" />
   <br />
-  <sub>**Building** &nbsp;•&nbsp; **Learning** &nbsp;•&nbsp; **Innovating**</sub>
+  <sub>Building &nbsp;•&nbsp; Learning &nbsp;•&nbsp; Innovating</sub>
 </td>
 </tr>
 </table>
