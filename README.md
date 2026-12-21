@@ -2,41 +2,6 @@
   <img src="assets/banner.png" width="100%" alt="Aditya Kumar — Full Stack Developer and Problem Solver" />
 </div>
 
-<table>
-<tr>
-<td width="28%" valign="top" align="center">
-
-<img src="https://github.com/Aditya-kumar2004.png" width="155" alt="Aditya Kumar profile photo" />
-
-## Aditya Kumar
-
-`@Aditya-kumar2004`
-
-Full Stack Developer building practical web applications and solving real-world problems.
-
-**Education**  
-B.Tech CS/IT Student
-
-**Location**  
-India
-
-**Currently interested in**
-- Full Stack Development
-- System Design
-- AI Applications
-- Data Structures & Algorithms
-
-**Profile views**
-
-<img src="https://komarev.com/ghpvc/?username=Aditya-kumar2004&style=flat-square&color=555b66&label=Lifetime+views" alt="Lifetime profile views" />
-
-**Connect**
-
-[Email](mailto:adityakuma876@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aditya-kumar7050/) · [LeetCode](https://leetcode.com/u/adityakr2004/)
-
-</td>
-<td width="72%" valign="top">
-
 ## About Me
 
 Hello! I'm **Aditya Kumar**, a Computer Science student and Full Stack Developer. I enjoy developing practical applications, designing backend systems, working with databases and exploring modern technologies.
@@ -81,10 +46,6 @@ const aditya = {
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,redis,git,docker,postman,vscode&theme=dark" alt="MySQL, MongoDB, PostgreSQL, Firebase, Redis, Git, Docker, Postman and VS Code" />
 
 </div>
-
-</td>
-</tr>
-</table>
 
 ---
 
