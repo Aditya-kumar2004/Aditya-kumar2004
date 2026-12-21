@@ -1,3 +1,4 @@
+import base64
 import html
 import os
 import re
@@ -100,6 +101,95 @@ def format_date(value):
         return "Unknown"
 
 
+SKIP_LOGOS = {
+    "vite.svg", "react.svg", "next.svg", "vercel.svg",
+    "default.png", "placeholder.png", "placeholder.svg",
+}
+
+MIME_BY_EXT = {
+    ".svg": "image/svg+xml",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".webp": "image/webp",
+}
+
+
+def find_repo_logo_data_uri(repo):
+    """Find a project's own logo/favicon inside its GitHub repo and return a data URI."""
+    repo_name = repo.get("name", "")
+    branch = repo.get("default_branch") or "main"
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if GITHUB_TOKEN:
+        headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+
+    try:
+        tree_url = f"https://api.github.com/repos/{GITHUB_USERNAME}/{repo_name}/git/trees/{branch}?recursive=1"
+        r = requests.get(tree_url, headers=headers, timeout=15)
+        if r.status_code != 200:
+            return None
+        tree = r.json().get("tree", [])
+    except Exception:
+        return None
+
+    candidates = []
+    for item in tree:
+        if item.get("type") != "blob":
+            continue
+        path = item.get("path", "")
+        pl = path.lower()
+        if any(skip in pl for skip in ("node_modules/", ".git/", "dist/", "build/", "__pycache__/", "venv/")):
+            continue
+        fname = os.path.basename(pl)
+        if fname in SKIP_LOGOS:
+            continue
+        ext = os.path.splitext(fname)[1]
+        if ext not in MIME_BY_EXT:
+            continue
+        if any(k in fname for k in ("logo", "brand", "emblem", "favicon", "app-icon", "icon")):
+            score = 0
+            if "logo" in fname:
+                score += 10
+            elif "brand" in fname or "emblem" in fname:
+                score += 8
+            elif "app-icon" in fname:
+                score += 7
+            elif "favicon" in fname:
+                score += 5
+            elif "icon" in fname:
+                score += 3
+            if ext == ".png":
+                score += 3
+            elif ext == ".svg":
+                score += 2
+            elif ext == ".webp":
+                score += 2
+            # Prefer shallow / public paths
+            if pl.startswith("public/") or pl.startswith("assets/") or "/" not in pl:
+                score += 2
+            size = item.get("size", 0)
+            if 100 <= size <= 220_000:
+                candidates.append((score, -size, path, ext))
+
+    if not candidates:
+        return None
+
+    candidates.sort(reverse=True)
+    best_path, best_ext = candidates[0][2], candidates[0][3]
+    raw_url = f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{repo_name}/{branch}/{best_path}"
+    try:
+        img_r = requests.get(raw_url, timeout=15)
+        if img_r.status_code != 200 or not img_r.content or len(img_r.content) > 220_000:
+            return None
+        b64 = base64.b64encode(img_r.content).decode("ascii")
+        return f"data:{MIME_BY_EXT[best_ext]};base64,{b64}"
+    except Exception:
+        return None
+
+
 def pick_icon_svg(repo_name, accent):
     n = repo_name.lower()
     if any(k in n for k in ["cert", "nptel", "doc", "verify", "vault", "book"]):
@@ -180,7 +270,15 @@ def render_card_svg(repo, idx):
     stars = repo.get("stargazers_count", 0)
     forks = repo.get("forks_count", 0)
     updated = format_date(repo.get("updated_at"))
-    icon_svg = pick_icon_svg(raw_name, accent)
+
+    logo_uri = find_repo_logo_data_uri(repo)
+    if logo_uri:
+        icon_inner = (
+            f'<defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs>'
+            f'<image href="{logo_uri}" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>'
+        )
+    else:
+        icon_inner = pick_icon_svg(raw_name, accent)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 162" width="460" height="162">
   <defs>
@@ -203,9 +301,9 @@ def render_card_svg(repo, idx):
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
-  <!-- Glowing accent icon box -->
+  <!-- Glowing accent icon box (real project logo when available) -->
   <rect x="17" y="20" width="42" height="42" rx="10" fill="{icon_bg}" stroke="{accent}" stroke-opacity="0.65" stroke-width="1.3"/>
-  {icon_svg}
+  {icon_inner}
 
   <!-- Repo title -->
   <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="{title_size}" font-weight="700" fill="#f0f6fc">{name}</text>
