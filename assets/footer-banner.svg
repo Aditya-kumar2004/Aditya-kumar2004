@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#131526"/>
+      <stop offset="100%" stop-color="#1c1934"/>
+    </linearGradient>
+    <radialGradient id="purpleGlowLeft" cx="12%" cy="68%" r="34%">
+      <stop offset="0%" stop-color="#7c6cf0" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#4c3f9e" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlowRight" cx="88%" cy="68%" r="34%">
+      <stop offset="0%" stop-color="#7c6cf0" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#4c3f9e" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mtnFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3354"/>
+      <stop offset="100%" stop-color="#121626"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161a29"/>
+      <stop offset="100%" stop-color="#090c12"/>
+    </linearGradient>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c6cf0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7c6cf0" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c6cf0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7c6cf0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b4252"/>
+      <stop offset="50%" stop-color="#6c63a8"/>
+      <stop offset="100%" stop-color="#3b4252"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Night sky fading seamlessly from GitHub Dark -->
+  <rect width="1200" height="220" fill="url(#skyBg)"/>
+  <rect width="1200" height="220" fill="url(#purpleGlowLeft)"/>
+  <rect width="1200" height="220" fill="url(#purpleGlowRight)"/>
+
+  <!-- Subtle stars -->
+  <g fill="#cdd9e5" opacity="0.55">
+    <circle cx="95" cy="34" r="1.1"/>
+    <circle cx="210" cy="60" r="0.9"/>
+    <circle cx="310" cy="24" r="1"/>
+    <circle cx="430" cy="48" r="0.8"/>
+    <circle cx="770" cy="42" r="0.9"/>
+    <circle cx="890" cy="28" r="1.1"/>
+    <circle cx="990" cy="64" r="0.9"/>
+    <circle cx="1110" cy="38" r="1.1"/>
+    <circle cx="1055" cy="95" r="0.8"/>
+    <circle cx="155" cy="92" r="0.8"/>
+  </g>
+
+  <!-- Far mountains (left & right framing the center pill) -->
+  <polygon points="0,165 55,112 108,136 168,78 242,126 318,104 405,152 470,175 0,220" fill="url(#mtnFar)" opacity="0.9"/>
+  <polygon points="168,78 190,115 242,126 208,118 168,78" fill="#a8b4dc" opacity="0.22"/>
+  <polygon points="168,78 140,124 108,136 146,112" fill="#8b97c7" opacity="0.16"/>
+
+  <polygon points="1200,165 1145,112 1092,136 1032,78 958,126 882,104 795,152 730,175 1200,220" fill="url(#mtnFar)" opacity="0.9"/>
+  <polygon points="1032,78 1010,115 958,126 992,118 1032,78" fill="#a8b4dc" opacity="0.22"/>
+  <polygon points="1032,78 1060,124 1092,136 1054,112" fill="#8b97c7" opacity="0.16"/>
+
+  <!-- Near ridge & dark pine silhouette -->
+  <path d="M0,190 Q140,148 280,178 T600,192 T920,178 T1200,190 L1200,220 L0,220 Z" fill="url(#mtnNear)"/>
+  <!-- Bottom fade into #0d1117 -->
+  <g fill="#090c12">
+    <polygon points="18,220 26,184 34,220"/>
+    <polygon points="48,220 55,192 62,220"/>
+    <polygon points="84,220 93,178 102,220"/>
+    <polygon points="132,220 139,190 146,220"/>
+    <polygon points="175,220 183,182 191,220"/>
+    <polygon points="222,220 230,194 238,220"/>
+    <polygon points="962,220 970,194 978,220"/>
+    <polygon points="1009,220 1017,182 1025,220"/>
+    <polygon points="1054,220 1061,190 1068,220"/>
+    <polygon points="1098,220 1107,178 1116,220"/>
+    <polygon points="1138,220 1145,192 1152,220"/>
+    <polygon points="1166,220 1174,184 1182,220"/>
+  </g>
+
+  <!-- Accent divider lines -->
+  <line x1="255" y1="158" x2="368" y2="158" stroke="url(#lineLeft)" stroke-width="1.6"/>
+  <line x1="832" y1="158" x2="945" y2="158" stroke="url(#lineRight)" stroke-width="1.6"/>
+
+  <!-- Centered pill badge -->
+  <rect x="385" y="132" width="430" height="52" rx="26" fill="#0d1117" fill-opacity="0.82" stroke="url(#pillBorder)" stroke-width="1.3"/>
+
+  <!-- Heart outline icon -->
+  <path d="M428 164.5l-1.2-1.1C422.5 159.5 419.7 157 419.7 153.9c0-2.5 2-4.4 4.5-4.4 1.4 0 2.8.65 3.8 1.7 1-1.05 2.4-1.7 3.8-1.7 2.5 0 4.5 1.9 4.5 4.4 0 3.1-2.8 5.6-7.1 9.5l-1.2 1.1z" fill="none" stroke="#b9c6d8" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Text inside pill -->
+  <text x="454" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#e6edf3">
+    <tspan fill="#a395f8">Thank you</tspan> for visiting my GitHub profile!
+  </text>
+</svg>

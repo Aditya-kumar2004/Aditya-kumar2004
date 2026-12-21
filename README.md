@@ -247,20 +247,31 @@ Automatically synchronized from my public, non-fork GitHub repositories. Each pr
 
 ## Most Used Languages
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-kumar2004&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used programming languages" />
-</div>
+<table>
+<tr>
+<td width="54%" align="center" valign="middle">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-kumar2004&layout=compact&theme=github_dark&hide_border=true&langs_count=8&bg_color=0d1117" alt="Most used programming languages" />
+</td>
+<td width="46%" align="center" valign="middle">
+  <img src="assets/languages-desk.svg" width="100%" alt="Developer desk illustration" />
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### Let's Build Something Meaningful
+<h3><code>&lt;/&gt;</code> &nbsp; Let's Build Something Meaningful</h3>
 
-Open to learning, collaboration and exciting software development opportunities.
+<sub>Open to learning, collaboration and exciting software development opportunities.</sub>
 
-[Email](mailto:adityakuma876@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aditya-kumar7050/) · [LeetCode](https://leetcode.com/u/adityakr2004/) · [GitHub](https://github.com/Aditya-kumar2004)
+<br /><br />
 
-**Thanks for visiting my GitHub profile!**
+<a href="mailto:adityakuma876@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aditya-kumar7050/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/adityakr2004/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>&nbsp;&nbsp;<a href="https://github.com/Aditya-kumar2004"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br /><br />
+
+<img src="assets/footer-banner.svg" width="100%" alt="Thank you for visiting my GitHub profile!" />
 
 </div>
