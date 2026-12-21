@@ -272,6 +272,6 @@ Automatically synchronized from my public, non-fork GitHub repositories. Each pr
 
 <br /><br />
 
-<img src="assets/footer-banner.svg" width="100%" alt="Thank you for visiting my GitHub profile!" />
+<img src="assets/footer-banner.png" width="100%" alt="Thank you for visiting my GitHub profile!" />
 
 </div>
