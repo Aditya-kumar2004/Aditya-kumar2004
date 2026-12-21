@@ -31,9 +31,9 @@
   <img src="assets/stats-desk.svg" width="100%" alt="Developer desk illustration" />
 </td>
 <td width="60%" align="center" valign="middle">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&background=0d1117&border=30363d&stroke=30363d&ring=f59e0b&fire=fbbf24&currStreakNum=ffffff&sideNums=f59e0b&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&border_radius=12" width="100%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-kumar2004&background=0d1117&border=30363d&stroke=30363d&ring=10b981&fire=34d399&currStreakNum=ffffff&sideNums=10b981&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&border_radius=12" width="100%" alt="GitHub contribution streak" />
   <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=Aditya-kumar2004&style=for-the-badge&color=f59e0b&labelColor=161b22&label=TOTAL+PROFILE+VIEWS" alt="Total lifetime profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Aditya-kumar2004&style=for-the-badge&color=10b981&labelColor=161b22&label=TOTAL+PROFILE+VIEWS" alt="Total lifetime profile views" />
 </td>
 </tr>
 </table>
