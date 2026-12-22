@@ -8,7 +8,8 @@
 <tr>
 <td width="52%" valign="middle">
 
-> Hi, I'm **Aditya Kumar**, a Computer Science student and Full Stack Developer. I enjoy creating practical applications, solving real-world problems, and continuously learning new technologies to build impactful solutions.
+> Hi, I'm Aditya Kumar (`Aditya-kumar2004`), a Computer Science and Engineering (CSE) student at Lovely Professional University (LPU) in Punjab, India, and a Full Stack Developer. I enjoy creating practical applications, solving real-world problems, and building scalable web platforms—explore my work on GitHub at https://github.com/Aditya-kumar2004.
+
 
 <img src="assets/about-code.svg" width="100%" alt="about_me.js" />
 
