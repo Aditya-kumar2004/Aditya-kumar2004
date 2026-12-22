@@ -5,12 +5,12 @@
       <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#f472b6" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
     </linearGradient>
     <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -20,7 +20,7 @@
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
   <!-- Glowing accent icon box (real project logo when available) -->
-  <rect x="17" y="20" width="42" height="42" rx="10" fill="#0a291f" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="#2b1222" stroke="#f472b6" stroke-opacity="0.65" stroke-width="1.3"/>
   <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/png;base64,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" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
 
   <!-- Repo title -->
@@ -40,7 +40,7 @@
   <!-- Footer stats with crisp icons -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
     <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> 1</text>
-    <text x="58" y="139"><tspan fill="#10b981">⑂</tspan> 0 Forks</text>
+    <text x="58" y="139"><tspan fill="#f472b6">⑂</tspan> 0 Forks</text>
     <text x="128" y="139">Updated: Nov 2026</text>
   </g>
 

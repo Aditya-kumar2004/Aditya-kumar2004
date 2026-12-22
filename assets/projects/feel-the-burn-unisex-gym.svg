@@ -5,12 +5,12 @@
       <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#f472b6" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
     </linearGradient>
     <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -20,7 +20,7 @@
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
   <!-- Glowing accent icon box (real project logo when available) -->
-  <rect x="17" y="20" width="42" height="42" rx="10" fill="#0a291f" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="#2b1222" stroke="#f472b6" stroke-opacity="0.65" stroke-width="1.3"/>
   <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTAwIiBmaWxsPSJub25lIj4KICA8IS0tIEZsYW1lIEljb24gQXJlYSAtLT4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZmxhbWVHcmFkaWVudCIgeDE9IjAlIiB5MT0iMTAwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRjQ1MDA7c3RvcC1vcGFjaXR5OjEiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdHlsZT0ic3RvcC1jb2xvcjojRkY4QzAwO3N0b3Atb3BhY2l0eToxIiAvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiNGRkQ3MDA7c3RvcC1vcGFjaXR5OjEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGZpbHRlciBpZD0iZ2xvdyI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjIuNSIgcmVzdWx0PSJjb2xvcmVkQmx1ciIvPgogICAgICA8ZmVNZXJnZT4KICAgICAgICA8ZmVNZXJnZU5vZGUgaW49ImNvbG9yZWRCbHVyIi8+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+CiAgICAgIDwvZmVNZXJnZT4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICAKICA8IS0tIFN0eWxpemVkIEZsYW1lL0R1bWJiZWxsIEljb24gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAsIDEwKSBzY2FsZSgwLjgpIj4KICAgIDxwYXRoIGQ9Ik01MCAwIEMyMCA0MCAwIDUwIDIwIDgwIEMzMCA5NSA1MCAxMDAgNTAgMTAwIEM1MCAxMDAgNzAgOTUgODAgODAgQzEwMCA1MCA4MCA0MCA1MCAwIFoiIGZpbGw9InVybCgjZmxhbWVHcmFkaWVudCkiIGZpbHRlcj0idXJsKCNnbG93KSIvPgogICAgPHBhdGggZD0iTTUwIDIwIEM0MCA0NSAzMCA1NSA0MCA3MCBDNDUgNzggNTAgODAgNTAgODAgQzUwIDgwIDU1IDc4IDYwIDcwIEM3MCA1NSA2MCA0NSA1MCAyMCBaIiBmaWxsPSIjRkZGIiBvcGFjaXR5PSIwLjMiLz4KICA8L2c+CgogIDwhLS0gVGV4dDogRmVlbCBUaGUgQnVybiAtLT4KICA8dGV4dCB4PSIxMDAiIHk9IjY1IiBmb250LWZhbWlseT0iJ0ludGVyJywgJ1JvYm90bycsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IiNGRkZGRkYiIGxldHRlci1zcGFjaW5nPSItMSI+CiAgICBGRUVMIFRIRSA8dHNwYW4gZmlsbD0idXJsKCNmbGFtZUdyYWRpZW50KSI+QlVSTjwvdHNwYW4+CiAgPC90ZXh0PgogIAogIDwhLS0gU3VidGl0bGU6IEd5bSAtLT4KICA8dGV4dCB4PSIxMDAiIHk9Ijg1IiBmb250LWZhbWlseT0iJ0ludGVyJywgJ1JvYm90bycsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI1MDAiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNDQ0NDQ0MiIGxldHRlci1zcGFjaW5nPSI0IiB0ZXh0LXRyYW5zZm9ybT0idXBwZXJjYXNlIj4KICAgIFVuaXNleCBHeW0KICA8L3RleHQ+Cjwvc3ZnPgo=" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
 
   <!-- Repo title -->
@@ -40,7 +40,7 @@
   <!-- Footer stats with crisp icons -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
     <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> 1</text>
-    <text x="58" y="139"><tspan fill="#10b981">⑂</tspan> 0 Forks</text>
+    <text x="58" y="139"><tspan fill="#f472b6">⑂</tspan> 0 Forks</text>
     <text x="128" y="139">Updated: Mar 2026</text>
   </g>
 
