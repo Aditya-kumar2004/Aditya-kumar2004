@@ -1,12 +1,15 @@
 import base64
 import html
+import io
 import os
 import re
 import textwrap
+import zlib
 from datetime import datetime
 from pathlib import Path
 
 import requests
+from PIL import Image
 
 GITHUB_USERNAME = "Aditya-kumar2004"
 GITHUB_TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
@@ -184,8 +187,20 @@ def find_repo_logo_data_uri(repo):
         img_r = requests.get(raw_url, timeout=15)
         if img_r.status_code != 200 or not img_r.content or len(img_r.content) > 220_000:
             return None
-        b64 = base64.b64encode(img_r.content).decode("ascii")
-        return f"data:{MIME_BY_EXT[best_ext]};base64,{b64}"
+        if best_ext == ".svg":
+            b64 = base64.b64encode(img_r.content).decode("ascii")
+            return f"data:image/svg+xml;base64,{b64}"
+
+        # Downscale raster logos to crisp tiny 76x76 WebP so cards stay ~3-6 KB instead of 40-220 KB
+        im = Image.open(io.BytesIO(img_r.content)).convert("RGBA")
+        w, h = im.size
+        side = min(w, h)
+        im = im.crop(((w - side) // 2, (h - side) // 2, (w + side) // 2, (h + side) // 2))
+        im = im.resize((76, 76), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        im.save(buf, format="WEBP", quality=82, method=6)
+        b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+        return f"data:image/webp;base64,{b64}"
     except Exception:
         return None
 
@@ -230,9 +245,9 @@ def pick_icon_svg(repo_name, accent):
 
 
 def render_card_svg(repo, idx):
-    accent, icon_bg = CARD_THEMES[idx % len(CARD_THEMES)]
-
     raw_name = repo.get("name", "Unnamed repository")
+    # Stable color per repo name so adding/removing 1 repo never churns all other cards
+    accent, icon_bg = CARD_THEMES[zlib.crc32(raw_name.lower().encode("utf-8")) % len(CARD_THEMES)]
     # Smart font sizing so longer names fit cleanly without ugly truncation
     if len(raw_name) <= 24:
         title_size = 15.8
