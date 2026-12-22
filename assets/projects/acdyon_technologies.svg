@@ -5,12 +5,12 @@
       <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#2dd4bf" stop-opacity="0.32"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
     </linearGradient>
     <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -20,7 +20,7 @@
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
   <!-- Glowing accent icon box (real project logo when available) -->
-  <rect x="17" y="20" width="42" height="42" rx="10" fill="#0a2825" stroke="#2dd4bf" stroke-opacity="0.65" stroke-width="1.3"/>
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="#0d2233" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.3"/>
   <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aAogICAgZD0iTTAgNEMwIDEuNzkwODYgMS43OTA4NiAwIDQgMEgyOEMzMC4yMDkxIDAgMzIgMS43OTA4NiAzMiA0VjI4QzMyIDMwLjIwOTEgMzAuMjA5MSAzMiAyOCAzMkg0QzEuNzkwODYgMzIgMCAzMC4yMDkxIDAgMjhWNFoiCiAgICBmaWxsPSIjMDkwOTBCIiAvPgogIDxwYXRoIGQ9Ik0xNCAxN0g0TDggMTNIMTJMMjEgNEgyN0wxNCAxN1oiIGZpbGw9IiNEOUQ5RDkiIC8+CiAgPHBhdGggZD0iTTE1IDIwVjE4TDI4IDVWN0wxNSAyMFoiIGZpbGw9IiNEOUQ5RDkiIC8+CiAgPHBhdGggZD0iTTE1IDI0VjIyTDI4IDlWMTFMMTUgMjRaIiBmaWxsPSIjRDlEOUQ5IiAvPgogIDxwYXRoIGQ9Ik0xNSAyOFYyNkwyMCAyMVYyM0wxNSAyOFoiIGZpbGw9IiNEOUQ5RDkiIC8+Cjwvc3ZnPg==" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
 
   <!-- Repo title -->
@@ -40,7 +40,7 @@
   <!-- Footer stats with crisp icons -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
     <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> 0</text>
-    <text x="58" y="139"><tspan fill="#2dd4bf">⑂</tspan> 0 Forks</text>
+    <text x="58" y="139"><tspan fill="#38bdf8">⑂</tspan> 0 Forks</text>
     <text x="128" y="139">Updated: Aug 2026</text>
   </g>
 
