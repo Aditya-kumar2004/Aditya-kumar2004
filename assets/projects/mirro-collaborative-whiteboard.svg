@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 162" width="460" height="162">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11151d"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#fb7185" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer neon gradient border card -->
+  <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.6"/>
+  <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
+
+  <!-- Glowing accent icon box (real project logo when available) -->
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="#2d131a" stroke="#fb7185" stroke-opacity="0.65" stroke-width="1.3"/>
+  <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/webp;base64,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" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
+
+  <!-- Repo title -->
+  <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#f0f6fc">mirro-collaborative-whiteboard</text>
+
+  <!-- Language pill badge -->
+  <rect x="346.0" y="24" width="96.0" height="23" rx="11.5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="358.5" cy="35.5" r="4.2" fill="#F7DF1E"/>
+  <text x="368.0" y="39.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e6edf3">JavaScript</text>
+
+  <!-- Description -->
+  <text x="72" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9ca3af">Mirro is an AI-powered real-time collaborative</text><text x="72" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#9ca3af">whiteboard for brainstorming, diagram creation...</text>
+
+  <!-- Divider -->
+  <line x1="18" y1="115" x2="442" y2="115" stroke="#1e2430" stroke-width="1"/>
+
+  <!-- Footer stats with crisp icons -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
+    <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> 0</text>
+    <text x="58" y="139"><tspan fill="#fb7185">⑂</tspan> 0 Forks</text>
+    <text x="128" y="139">Updated: Dec 2026</text>
+  </g>
+
+  <!-- Repository button with mini GitHub Octocat icon -->
+  <rect x="334" y="123" width="108" height="25" rx="7" fill="#151b24" stroke="#3a4352" stroke-width="1"/>
+  <g transform="translate(345, 128) scale(0.62)">
+    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#e6edf3"/>
+  </g>
+  <text x="396" y="139.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#e6edf3">Repository ↗</text>
+</svg>
