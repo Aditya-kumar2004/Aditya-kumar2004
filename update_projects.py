@@ -373,10 +373,10 @@ def write_cards(repos):
     return card_paths
 
 
-def generate_project_grid(repos, card_paths):
-    if not repos:
-        return '<p align="center">No public non-fork repositories found.</p>'
+VISIBLE_COUNT = 8
 
+
+def build_rows(repos, card_paths):
     rows = []
     for index in range(0, len(repos), 2):
         cells = []
@@ -392,13 +392,32 @@ def generate_project_grid(repos, card_paths):
         if len(cells) == 1:
             cells.append('<td width="50%"></td>')
         rows.append("<tr>" + "".join(cells) + "</tr>")
+    return "".join(rows)
 
-    return (
-        '<table width="100%">'
-        + "".join(rows)
-        + "</table>"
-        + f'<p align="center"><sub>Explore all {len(repos)} public repositories on <a href="https://github.com/{GITHUB_USERNAME}?tab=repositories">GitHub</a></sub></p>'
+
+def generate_project_grid(repos, card_paths):
+    if not repos:
+        return '<p align="center">No public non-fork repositories found.</p>'
+
+    featured = repos[:VISIBLE_COUNT]
+    remaining = repos[VISIBLE_COUNT:]
+
+    output = f'<table width="100%">{build_rows(featured, card_paths)}</table>'
+
+    if remaining:
+        output += (
+            "\n<details>\n"
+            f"<summary><b>See more repositories ({len(remaining)} more)</b></summary>\n"
+            "<br />\n"
+            f'<table width="100%">{build_rows(remaining, card_paths)}</table>\n'
+            "</details>"
+        )
+
+    output += (
+        f'\n<p align="center"><sub>Explore all {len(repos)} public repositories on '
+        f'<a href="https://github.com/{GITHUB_USERNAME}?tab=repositories">GitHub</a></sub></p>'
     )
+    return output
 
 
 def update_readme(content):
