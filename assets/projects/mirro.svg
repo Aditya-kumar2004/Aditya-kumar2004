@@ -5,12 +5,12 @@
       <stop offset="100%" stop-color="#090b10"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.95"/>
-      <stop offset="48%" stop-color="#fb7185" stop-opacity="0.32"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#2b3340" stop-opacity="0.7"/>
     </linearGradient>
     <radialGradient id="iconAura" cx="12%" cy="28%" r="36%">
-      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -20,11 +20,11 @@
   <rect x="1.2" y="1.2" width="457.6" height="159.6" rx="14" fill="url(#iconAura)"/>
 
   <!-- Glowing accent icon box (real project logo when available) -->
-  <rect x="17" y="20" width="42" height="42" rx="10" fill="#2d131a" stroke="#fb7185" stroke-opacity="0.65" stroke-width="1.3"/>
-  <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/webp;base64,UklGRloFAABXRUJQVlA4IE4FAAAQGQCdASpMAEwAPmEqkEckIiGhKPJMcIAMCUAYMRTacxNN3vRHtyeeO9HO8l70HMmvv35X5TF85+V3rfuIP8lv5XKP63/quNjtjvI58G/xD1HP6z/wPT0z0fRn/h9wT+X/1z/f9jc27UXLJ/d6BHVOXs7ZITQuTDLlM+MGLkAZn3ewXTcans9LMrFMN72EUzt0BOM5tX1fyF7BS9ekMEfKRtgLV4JyaWjp23o8BW3WMDZ21s4R06uv+GtZmv+ACuP1jWIYobjYt3P7GF/qgrhQAAD+/0GbxgCTbVu35Uu9lfaCGGhLsq//4gUJjXQn83bFgvux22ePcIIGQWA7mXKIfxQ6zUbb+7nChFWcVWzrjXRhLKMHkn3gUhm2PR/YVbK54P7nKxjdHasI4T/FoIfaD96+6VgK8ENxDWtbjf30COrgblQnDqP5fLrAj5hIxY0jvpLvyJpX2Szi+e8iNrM32+6UVeEu+wLv035otPSgxWr09/tBEo9SE+vfBAm0FRkmFilgYz8k/9+P+PcTtDYYCNVzF4Ug/NEftT6WGEb3brFAvYwB2XH11GnZap2j8BrhZ0xj82w8Sz0oLSGbvx5r33h6PINYyBqlF8lMh+6aZlPrnnT6tbx3H6DtE8hXdrVK138H7VFbrQ4XBz9w8hjJZLTPy5GrsM17E/9fpfU64u3IMmX7fBMFGK6VhyI4F/uM2kZJ/fgdIB25duxeG9uLJXAU3FVue6ZVd4r5Mxzr0ySyeTZTXb80oL3/VavmY4lVt2wHcYakI6hppkdkylp1Tf0l2CUNCapyz8AS2ZzDEtLsAqavnELN/OHDRr+L71T0Cy6L7taa+Rk1dV2lalcZlhY/c//8imAbI66202Hz9sLPH3+FjeVGn7mRQP2zUUJrswlK0FIlWxycQqEwZf/Xv6M9wfjwr7j/Dy6MSiIGVvhfP77MNYSJkAtaBayYkz1+nUAe/10qog7e+ufw10VXffQRzOXlHynkxKbwiIbkYt2AMWP/+ilVh+ChFD+3QDG3EUTqEX3eG9gy/5z2YM4XZNPnfeOdMbjxZToHhup9ire+ZPvSmShfaRIwtZmwI24LtlxjMvdEmFF8aHiq16vbNecyF45PvZ5/9yw3kHDdVV9v1eZWqKFYPyq/lbChiy/nqb5A0khNlw/+MUSJDzN44VvbRRYYZT/Phaa6GenoWyhlmjRdhQ/doHbjGFLnMTx6XetSvlNBvwB4blg4LV9KnDqwF9WocZZQZ8C8i+NJqps1bUX8vauu9v+7fPImchPoXzC0n/6QUN/d+WSRCBQASbYFkUb1aDrm7Km35Eq4vkYcRELIWxsb54eCOjEC63QbkLJYIVbifdrhdGd8Fw1Fu/5Bnwoysw54/7lqDvWLhYUp3VXxasuJxO/W+uUe+eGfE+V0rzO5PLo7/ARdea1GlLUmGXhyFXZrZvJHvvbJle+IORtzaWE/qvD0X0Kj8ubomF4yioHgkfYW6g77OwCqX+ho4m/JkIv25YDm5TaACoJ0mdiTRMrxiprLeLM1uk95kQnxM2eUocPR+F79JqVMX2rZYiJji34hNdamEpy1di4ov+6Ry1CE+iW9cW0hof6l5dMkOcA0U2FDvnqxLzI9MsDQnzgi5ZDSgx7K0rQtkNJJYF1kqThgjT/naOjFYPcDf4hrQeJ9jI9Fgv4no1uKJEr9P1Jj70lz6J5/tosxcRL/lTBPKOq6L9LMPaYIntYa4VAvrnKHwz7tfeh8kRB66H0YEEarT5O/uJQr6+6mvJr8+8F6umndJntOFdHzlJt1kYXqtPixen52CAAAAA==" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
+  <rect x="17" y="20" width="42" height="42" rx="10" fill="#0d2233" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.3"/>
+  <defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs><image href="data:image/webp;base64,UklGRiIFAABXRUJQVlA4WAoAAAAQAAAASwAASwAAQUxQSHADAAABoITtnyFJ+v0jojFr27Zt27btPdm2UVjbtu0d27bZVRHx/x1S1TjtM4eImAAslFOkKwGs6TxinZVczQKYzmKQNHmG9K5sCdM5DBY77Lz9m2BykJx/IExnMNh/OMle28BkhdDGySuKdDwjmy2g956TVhXJUNUab4DreBavskayxvvg8nj9GqbjAX00kgz6E0wu9kQnFPTI+DFfYD+BdDiHJ1gjWeOdcHk8u6MTGll9EkMIHL2CSL6vYBoiIlJARCQLBlv8RfK3jWCQp85n4FKMSxUAxgkAWJtlnACAtZIGA7frsbsYGIhLmrQLMnIaA2DRFZa1gEjCGACLrbCsA2DTGqkaY9wSBoBg/VNOOvnkk05ZxwI73v/7uFnTBr58IGAAC2x//x/jZ00b/M6pLbAp7qhTTj391FMOBlY85eSTTzplG6MaOLgZAsDhaqZegk0/ZPbHq8BYrPsus/vsBwsIFpvD5HBgPyafgWpdn4VFysW+LYS2cOSBs6k+qGr0gcPWMjhoGtUHVY3Bk2fDQrDo6FAPdd8d2DPUwwJ/y5mqnodmXUJPKj+r0TO7zh7Yu07P7BC5G6xg0XGMjOwF7MXIyB9maOS4xSC5khp91BATDCyNZFAfNHolycDu1hRLap2Pw6FA1MjUmGAkVZk7cle4Bqhq1B1gizBw2DV77njmH4wJBo2c/8ShOxz0VFQl6fUmNDWA9PzHCIpEfrAUAJh3GBKMHL41kseFmOCbcA2p82K4IkG7N6HJmiYsPVWVpMZ5m6HZGtuMtxnIwF9hGqIzVoAUidwfDgAcKvQkPR9GMwA4c2wisg+kEXP5IiwKRA51IilyZorqtsYmDDaKVEYOdSgW+W/cQwp5vgWLpMVejKRy8uKQhGDZ6SkjWxoQ+M7fVlDsbrgUgy1JMrIn0gWtoxkb99RFsA24OseGSmXgjzAZTUPb4+6lIQ04L8f6IeVz2AzXLrcib46zi33aQW6RruQOdCV3/g/iIr/A+wX+zBzrtfm6b/Mf5Rnka77mhyVG+Zqv+e7Anr7mfZu/vcDVTL0ox0ZM/THPFCZntACLzWNyBLAfUx/KZbBX9Zly+ZnqLjApghVKlXK5VL0MJsPcWSmVS5V7HNByf6VULlVvBjaslsrlUvWoXF2tcamSQ1yqzWNd0iasS1pAXKopsNBfVlA4IIwBAACQCgCdASpMAEwAPmEsk0ekIiGhI/VaMIAMCWcA1NQTxG8riZXa31JhvcDQyxVFdXnDb7LXrwHpLe5RhryrECDs4f9lOR/u5jiEp109xHEDzvz2Fitx7kfd7ohoYAAA/v02aQl2qo5ieP7ThO8+ubzilXCdcSEp9E6SKhuM79v8Q7Z3n3W/7Y/P2EvqJAFHX/+FcymOXvD/In/eefZ66g/4lljEkxD7eeZezCUxQ3WuFvyekBd9rbAq2me1inBM+IrLeE2xk0+swYPbZ8dv7G0l4WZJ7sYGxtj5nzdZhw9oYNb8XPGT88iO8Lojq1SSTIX/VzxoKuVvjxd/1739bBPXUAFHOs75I6FDfn+4y0MNMJI7aoPsaoj8+A8gtaJqJspnoiC8MIOja2lH3m93Cu6AkF5BTQHLtZX+g1IPDxtZxO6mygNb2mVPP+bPZtYMxlOPBMAO+O44p9ez7dznPiTLevUbbulKy1OwFtd8bOCSvRCEFvmFwtlPobT+VY0I4EyZvE0+lFikghAAAAA=" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
 
   <!-- Repo title -->
-  <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.6" font-weight="700" fill="#f0f6fc">mirro-collaborative-whiteboard</text>
+  <text x="72" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.8" font-weight="700" fill="#f0f6fc">mirro</text>
 
   <!-- Language pill badge -->
   <rect x="346.0" y="24" width="96.0" height="23" rx="11.5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -40,7 +40,7 @@
   <!-- Footer stats with crisp icons -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" fill="#9ca3af">
     <text x="18" y="139"><tspan fill="#fbbf24">★</tspan> 0</text>
-    <text x="58" y="139"><tspan fill="#fb7185">⑂</tspan> 0 Forks</text>
+    <text x="58" y="139"><tspan fill="#38bdf8">⑂</tspan> 0 Forks</text>
     <text x="128" y="139">Updated: Dec 2026</text>
   </g>
 
