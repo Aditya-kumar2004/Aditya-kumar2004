@@ -107,7 +107,7 @@ A curated collection of full-stack applications, web platforms, and software eng
 <table>
 <tr>
 <td width="54%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-kumar2004&layout=compact&theme=github_dark&hide_border=true&langs_count=8&bg_color=0d1117" alt="Most used programming languages" />
+  <img src="assets/top-langs.svg" width="100%" alt="Most used programming languages" />
 </td>
 <td width="46%" align="center" valign="middle">
   <img src="assets/languages-desk.svg" width="100%" alt="Developer desk illustration" />

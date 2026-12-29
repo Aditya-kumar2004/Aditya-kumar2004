@@ -15,6 +15,7 @@ GITHUB_USERNAME = "Aditya-kumar2004"
 GITHUB_TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 API_URL = f"https://api.github.com/users/{GITHUB_USERNAME}/repos"
 CARDS_DIR = Path("assets/projects")
+TOP_LANGS_PATH = Path("assets/top-langs.svg")
 
 # Vibrant rotating card border/icon accent palettes (no plain orange spam)
 CARD_THEMES = [
@@ -440,12 +441,107 @@ def update_readme(content):
     return True
 
 
+def render_top_langs_svg(lang_totals, limit=8):
+    if not lang_totals:
+        return None
+
+    sorted_langs = sorted(lang_totals.items(), key=lambda x: x[1], reverse=True)[:limit]
+    total_bytes = sum(v for _, v in sorted_langs)
+    if total_bytes <= 0:
+        return None
+
+    width, height = 430, 178
+    bar_x, bar_y, bar_w, bar_h = 24, 52, width - 48, 9
+
+    # Stacked progress bar clipped to a rounded pill
+    segments = []
+    cur_x = bar_x
+    for i, (lang, val) in enumerate(sorted_langs):
+        seg_w = (val / total_bytes) * bar_w
+        if i == len(sorted_langs) - 1:
+            seg_w = max(0, (bar_x + bar_w) - cur_x)
+        color = LANGUAGE_COLORS.get(lang, "#8b949e")
+        segments.append(
+            f'<rect x="{cur_x:.2f}" y="{bar_y}" width="{seg_w:.2f}" height="{bar_h}" fill="{color}" />'
+        )
+        cur_x += seg_w
+
+    # Two-column legend
+    legend_items = []
+    col_x = [24, 224]
+    start_y = 84
+    row_h = 22
+    for idx, (lang, val) in enumerate(sorted_langs):
+        col = idx // 4
+        row = idx % 4
+        x = col_x[col]
+        y = start_y + row * row_h
+        pct = (val / total_bytes) * 100
+        color = LANGUAGE_COLORS.get(lang, "#8b949e")
+        label = html.escape(lang if len(lang) <= 14 else lang[:12] + "..")
+        legend_items.append(
+            f'<circle cx="{x + 5}" cy="{y - 4}" r="4.5" fill="{color}" />'
+            f'<text x="{x + 17}" y="{y}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif" '
+            f'font-size="12" fill="#e6edf3">{label} '
+            f'<tspan fill="#8b949e">{pct:.2f}%</tspan></text>'
+        )
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Most Used Languages">\n'
+        f'  <defs>\n'
+        f'    <clipPath id="barClip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4.5" /></clipPath>\n'
+        f'  </defs>\n'
+        f'  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />\n'
+        f'  <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Most Used <tspan fill="#f59e0b">Languages</tspan></text>\n'
+        f'  <g clip-path="url(#barClip)">{"".join(segments)}</g>\n'
+        f'  {"".join(legend_items)}\n'
+        f'</svg>\n'
+    )
+
+
+def update_top_langs(repos):
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if GITHUB_TOKEN:
+        headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+
+    lang_totals = {}
+    for repo in repos:
+        lang_url = repo.get("languages_url")
+        if not lang_url:
+            continue
+        try:
+            r = requests.get(lang_url, headers=headers, timeout=15)
+            if r.status_code != 200:
+                continue
+            for lang, num_bytes in r.json().items():
+                if isinstance(num_bytes, int) and num_bytes > 0:
+                    lang_totals[lang] = lang_totals.get(lang, 0) + num_bytes
+        except Exception:
+            continue
+
+    svg = render_top_langs_svg(lang_totals)
+    if not svg:
+        print("Skipping top-langs.svg update (no language data fetched).")
+        return
+
+    TOP_LANGS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    if not TOP_LANGS_PATH.exists() or TOP_LANGS_PATH.read_text(encoding="utf-8") != svg:
+        TOP_LANGS_PATH.write_text(svg, encoding="utf-8")
+        print(f"Updated {TOP_LANGS_PATH}.")
+    else:
+        print(f"{TOP_LANGS_PATH} is already up to date.")
+
+
 def main():
     print(f"Fetching public repositories for {GITHUB_USERNAME}...")
     repos = get_repos()
     print(f"Found {len(repos)} public, non-fork repositories.")
     card_paths = write_cards(repos)
     update_readme(generate_project_grid(repos, card_paths))
+    update_top_langs(repos)
 
 
 if __name__ == "__main__":
