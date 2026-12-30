@@ -192,14 +192,33 @@ def find_repo_logo_data_uri(repo):
             b64 = base64.b64encode(img_r.content).decode("ascii")
             return f"data:image/svg+xml;base64,{b64}"
 
-        # Downscale raster logos to crisp tiny 76x76 WebP so cards stay ~3-6 KB instead of 40-220 KB
+        # Fit logo inside a 76x76 padded canvas without cropping wide/tall wordmarks
         im = Image.open(io.BytesIO(img_r.content)).convert("RGBA")
-        w, h = im.size
-        side = min(w, h)
-        im = im.crop(((w - side) // 2, (h - side) // 2, (w + side) // 2, (h + side) // 2))
-        im = im.resize((76, 76), Image.Resampling.LANCZOS)
+        # Trim empty transparent margins so the actual logo fills the box nicely
+        alpha = im.getchannel("A")
+        bbox = alpha.getbbox()
+        if bbox:
+            im = im.crop(bbox)
+
+        # Detect dark logos on transparent backgrounds so they stay legible on dark cards
+        pixels = [p for p in im.getdata() if p[3] > 40]
+        is_transparent = len(pixels) < (im.width * im.height * 0.92)
+        bg = (0, 0, 0, 0)
+        if is_transparent and pixels:
+            avg_lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b, _ in pixels) / len(pixels)
+            if avg_lum < 120:
+                bg = (255, 255, 255, 255)
+
+        pad = 6
+        target = 76 - pad * 2
+        im.thumbnail((target, target), Image.Resampling.LANCZOS)
+        canvas = Image.new("RGBA", (76, 76), bg)
+        paste_x = (76 - im.width) // 2
+        paste_y = (76 - im.height) // 2
+        canvas.alpha_composite(im, (paste_x, paste_y))
+
         buf = io.BytesIO()
-        im.save(buf, format="WEBP", quality=82, method=6)
+        canvas.save(buf, format="WEBP", quality=84, method=6)
         b64 = base64.b64encode(buf.getvalue()).decode("ascii")
         return f"data:image/webp;base64,{b64}"
     except Exception:
@@ -291,7 +310,7 @@ def render_card_svg(repo, idx):
     if logo_uri:
         icon_inner = (
             f'<defs><clipPath id="logoClip"><rect x="19" y="22" width="38" height="38" rx="8"/></clipPath></defs>'
-            f'<image href="{logo_uri}" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>'
+            f'<image href="{logo_uri}" x="19" y="22" width="38" height="38" preserveAspectRatio="xMidYMid meet" clip-path="url(#logoClip)"/>'
         )
     else:
         icon_inner = pick_icon_svg(raw_name, accent)
