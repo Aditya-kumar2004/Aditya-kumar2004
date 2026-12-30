@@ -264,7 +264,7 @@ def pick_icon_svg(repo_name, accent):
     )
 
 
-def render_card_svg(repo, idx):
+def render_card_svg(repo):
     raw_name = repo.get("name", "Unnamed repository")
     # Stable color per repo name so adding/removing 1 repo never churns all other cards
     accent, icon_bg = CARD_THEMES[zlib.crc32(raw_name.lower().encode("utf-8")) % len(CARD_THEMES)]
@@ -376,11 +376,11 @@ def write_cards(repos):
     expected = set()
 
     card_paths = {}
-    for idx, repo in enumerate(repos):
+    for repo in repos:
         slug = safe_slug(repo["name"])
         filename = f"{slug}.svg"
         path = CARDS_DIR / filename
-        svg = render_card_svg(repo, idx)
+        svg = render_card_svg(repo)
         if not path.exists() or path.read_text(encoding="utf-8") != svg:
             path.write_text(svg, encoding="utf-8")
         expected.add(filename)
