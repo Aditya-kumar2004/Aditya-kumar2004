@@ -384,7 +384,11 @@ def write_cards(repos):
         if not path.exists() or path.read_text(encoding="utf-8") != svg:
             path.write_text(svg, encoding="utf-8")
         expected.add(filename)
-        card_paths[repo["name"]] = f"assets/projects/{filename}"
+        content_hash = f"{zlib.crc32(svg.encode('utf-8')) & 0xFFFFFFFF:08x}"
+        card_paths[repo["name"]] = (
+            f"https://raw.githubusercontent.com/{GITHUB_USERNAME}/{GITHUB_USERNAME}/main/"
+            f"assets/projects/{filename}?v={content_hash}"
+        )
 
     for existing in CARDS_DIR.glob("*.svg"):
         if existing.name not in expected:
